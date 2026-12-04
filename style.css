@@ -256,6 +256,18 @@ a:focus-visible {
   line-height: 1.5;
 }
 
+.store-badge {
+  display: inline-block;
+  margin: -2px -10px -10px;
+  padding: 10px;
+}
+
+.store-badge img {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
 .app-device {
   display: block;
   width: 150px;
